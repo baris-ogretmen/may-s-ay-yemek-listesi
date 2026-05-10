@@ -1,2 +1,2 @@
-# may-s-ay-yemek-listesi
+# mayis-ayi-yemek-listesi
 değişim koleji için
